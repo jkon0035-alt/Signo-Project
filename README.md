@@ -82,15 +82,15 @@ The gesture classifier was built from scratch:
 
 ## Project Structure
 signo/
-├── frontend/ # React app
-│ ├── src/
-│ │ ├── App.jsx # Main component — camera, detection, WebRTC
-│ │ └── App.css # Styles
-│ └── public/
-│ ├── asl_model_web/ # TensorFlow.js model
-│ └── labels.json # Class labels
-└── backend/ # Signalling server
-└── index.js # Socket.io signalling server
+|== frontend/ # React app
+│ |= src/
+│ │ |== App.jsx # Main component — camera, detection, WebRTC
+│ │ |== App.css # Styles
+│ |== public/
+│ |== asl_model_web/ # TensorFlow.js model
+│ |== labels.json # Class labels
+|== backend/ # Signalling server
+L = index.js # Socket.io signalling server
 
 ---
 
