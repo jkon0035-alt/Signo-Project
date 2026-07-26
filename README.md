@@ -79,8 +79,7 @@ The gesture classifier was built from scratch:
 - ❓ Built-in help guide for new users
 
 ---
-
-## Project Structure
+```
 signo/
 ├── frontend/          # React app
 │   ├── src/
@@ -91,6 +90,7 @@ signo/
 │       └── labels.json      # Class labels
 └── backend/           # Signalling server
     └── index.js       # Socket.io signalling server
+```
 
 ---
 
